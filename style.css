@@ -1,0 +1,238 @@
+/* style.css */
+:root {
+    --bg: #0f172a;
+    --bg-gradient: linear-gradient(135deg, #0f172a, #1e293b);
+
+    --card: #fef3c7;
+    --card-hover: #fde68a;
+
+    --primary: #f97316;
+    --primary-dark: #ea580c;
+
+    --text-main: #0f172a;
+    --text-muted: #475569;
+
+    --white: #ffffff;
+    --border: #e2e8f0;
+}
+
+/* Body */
+body {
+    background: var(--bg-gradient);
+    color: var(--white);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Header Section */
+.header-center {
+    text-align: center;
+    margin-bottom: 40px;
+    padding: 30px 20px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+}
+
+.header-center h1 {
+    font-size: 42px;
+    font-weight: 800;
+    color: var(--primary);
+    text-shadow: 0 4px 20px rgba(249,115,22,0.4);
+}
+
+.header-center p {
+    font-size: 18px;
+    margin-top: 8px;
+    color: #cbd5f5;
+}
+
+/* Topbar */
+.topbar {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 20px;
+    gap: 10px;
+}
+
+/* Cards */
+.card {
+    background: var(--card);
+    /*background: url('cardbg.jpg') center/cover no-repeat; */
+    color: var(--text-main);
+    border-radius: 20px;
+    padding: 24px;
+    margin: 25px auto;
+    max-width: 650px;
+    position: relative;
+
+    box-shadow: 
+        0 10px 25px rgba(0,0,0,0.2),
+        inset 0 1px 0 rgba(255,255,255,0.3);
+
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px) scale(1.01);
+    background: var(--card-hover);
+    box-shadow: 
+        0 20px 40px rgba(0,0,0,0.25),
+        inset 0 1px 0 rgba(255,255,255,0.4);
+}
+
+/* Decorative Accent Bar */
+.card::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 6px;
+    background: var(--primary);
+    border-radius: 20px 0 0 20px;
+}
+
+/* Title */
+.card-header h2 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.card-header a {
+    color: var(--text-main);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.card-header a:hover {
+    color: var(--primary);
+}
+
+/* Body */
+.card-body p {
+    color: var(--text-muted);
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+/* Footer */
+.card-footer {
+    margin-top: 18px;
+    padding-top: 12px;
+    border-top: 1px dashed rgba(0,0,0,0.1);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    font-size: 13px;
+}
+
+/* Author */
+.card-footer span {
+    font-weight: 600;
+    color: #334155;
+}
+
+/* Actions */
+.actions a {
+    margin-left: 12px;
+    font-weight: 600;
+    color: #64748b;
+}
+
+.actions a:hover {
+    color: var(--primary);
+}
+
+/* Buttons */
+button {
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    color: white;
+    padding: 10px 18px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+
+    box-shadow: 0 6px 18px rgba(249,115,22,0.4);
+    transition: all 0.25s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(249,115,22,0.5);
+}
+
+/* Forms */
+form input,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 12px;
+    border: none;
+
+    background: #fff;
+    box-shadow: inset 0 2px 5px rgba(0,0,0,0.05);
+}
+
+/* Divider */
+hr {
+    border: none;
+    height: 1px;
+    background: rgba(255,255,255,0.2);
+    margin: 25px 0;
+}
+/* Full post layout */
+.post-container {
+    max-width: 750px;
+    margin: 40px auto;
+    padding: 30px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+}
+
+/* Title */
+.post-title {
+    font-size: 38px;
+    font-weight: 800;
+    margin-bottom: 10px;
+    color: var(--white);
+}
+
+/* Meta */
+.post-meta {
+    font-size: 14px;
+    color: #cbd5f5;
+    margin-bottom: 25px;
+}
+
+/* Content */
+.post-content {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #e2e8f0;
+}
+
+/* Spacing between paragraphs */
+.post-content br {
+    margin-bottom: 10px;
+}
+
+/* Actions */
+.post-container .actions {
+    margin-top: 25px;
+    display: flex;
+    gap: 15px;
+}
+.card {
+    text-align: center;
+}
+.card h1 {
+    margin-bottom: 15px;
+}
+
+.card p {
+    margin-bottom: 10px;
+}
